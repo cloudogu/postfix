@@ -9,4 +9,5 @@ $DirCreateMode 0755
 $Umask 0022
 
 # configuration for mail (postfix)
-mail.{{ .Env.Get "POSTFIX_LOGLEVEL" }} /dev/stdout
+$ModLoad omstdout.so
+mail.{{ .Env.Get "POSTFIX_LOGLEVEL" }} :omstdout:
