@@ -7,6 +7,7 @@ include build/make/variables.mk
 include build/make/self-update.mk
 include build/make/release.mk
 include build/make/k8s-dogu.mk
+include build/make/bats.mk
 include build/make/prerelease.mk
 
 K8S_COMPONENT_SOURCE_VALUES = ${HELM_SOURCE_DIR}/values.yaml
