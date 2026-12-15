@@ -5,6 +5,8 @@ Im Folgenden finden Sie die Release Notes für das Postfix-Dogu.
 Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/ecosystem/operations-manual/dogus/postfix/changelog).
 
 ## [Unreleased]
+
+## [v3.11.8-1] - 2026-12-15
 ### Changed
 - Postfix wurde auf Version v3.11.8 aktualisiert [Release Notes](https://www.postfix.org/announcements/postfix-3.11.8.html)
 
