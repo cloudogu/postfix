@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v3.11.8-1] - 2026-12-15
+### Changed
+- [#92] Update Postfix to v3.11.8
+- [#92] Update base image to v3.24.4-1
+
+### Fixed
+- [#92] Fix missing Postfix logs with rsyslog bump
+
 ## [v3.11.7-1] - 2026-09-17
 ### Changed
 - [#89] Update Postfix to v3.11.7
